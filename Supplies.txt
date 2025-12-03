@@ -1,0 +1,10 @@
+Secret Seven,Enid Blyton,1200,21,Fiction
+Rich Dad Poor Dad,Robert Kiyosaki,2100,8,Non- Fiction
+The Great Gatsby,F. Scott fitzgerald,4100,11,Literature
+Lord of the files ,William Golding,3800,9,Literature
+Dune,Frank Herbert,1985,20,Science Fiction
+Hyperison,dan simmons,2900,15,Science Fiction
+This is Marketing,Seth Godin,3100,12,Non- Fiction
+Famous Five ,F.John,6788,7,Fiction
+Famous Five,Fernandoo,3400,23,Fiction
+This is forrest,J.silva,1200,32,Fiction
